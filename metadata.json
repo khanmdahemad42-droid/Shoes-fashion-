@@ -1,0 +1,6 @@
+{
+  "name": "Canvas & Tread",
+  "description": "Hand-painted custom footwear studio showcase featuring interactive 3D sneaker inspection, 10 studio editions, wearer lookbook, and custom slot reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
